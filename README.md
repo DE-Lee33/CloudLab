@@ -11,3 +11,6 @@ Personal cloud infrastructure design and implementation project
  
 ## 다음 단계
 S3·EBS, IAM, VPC
+
+## 학습 노트
+개념 정리: https://app.notion.com/p/AWS-43b41a2e0ed680289c35d5851de2a1a2?source=copy_link
